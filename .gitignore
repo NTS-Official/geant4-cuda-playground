@@ -1,0 +1,47 @@
+# Python environments, bytecode and test caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# CMake, Ninja and local builds
+/build/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/compile_commands.json
+/build.ninja
+/.ninja_*
+/CMakeUserPresets.json
+
+# Local physics data and raw simulation output
+/g4datasets/
+/results/
+*.root
+
+# Keep publication figures and tables, not exploratory reports.
+/figures/*/
+!/figures/formal/
+/figures/formal/physics/*
+!/figures/formal/physics/slab_deposit_keV_per_history.png
+
+# An unpacked source tree must never be staged as individual files.
+/Geant4/*
+
+# Machine-specific configuration and editor files
+/.cache/
+/.graphflow/
+/.zed/
+/.vscode/
+/.idea/
+/.vs/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store

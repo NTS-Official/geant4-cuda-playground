@@ -1,0 +1,4 @@
+-r requirements.txt
+opengate==10.1.2
+opengate-core==10.1.2
+uproot==5.7.9

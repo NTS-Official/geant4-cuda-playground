@@ -1,0 +1,4 @@
+[submodule "Geant4"]
+	path = Geant4
+	url = https://github.com/Geant4/geant4.git
+	shallow = true
